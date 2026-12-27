@@ -64,7 +64,24 @@ I used AI to generate the diagram for inheritance, crosschecked it with my initi
 
 ### Output
 ```
+EMPLOYEE PAYROLL   
+==============================
+Staff ID: EMP001 | Name: Nkansah Lilwin | Role: Salaried | Pay: GHS 5000.00
+Staff ID: EMP002 | Name: Kwaku Manu | Role: Hourly | Pay: GHS 3500.00
+Staff ID: EMP003 | Name: Akosua Boateng | Role: Commission | Pay: GHS 2500.00
+Staff ID: EMP004 | Name: Kofi Asare | Role: Intern | Pay: GHS 1200.00
 
+Total Payroll: GHS 12200.00
+
+BONUS CALCULATIONS
+10% Bonus: GHS 350.00
+15% Bonus: GHS 525.00
+
+EMPLOYEE DESCRIPTIONS
+Nkansah Lilwin is on a fixed amount.
+Kwaku Manu worked 170.0 hours.
+Akosua Boateng made sales worth GHS 10000.0.
+Kofi Asare is on a fixed amount.
 ```
 
 ### README Question 3 Answer
