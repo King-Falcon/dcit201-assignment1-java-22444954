@@ -55,4 +55,40 @@ public class MoMoWallet {
         return true;
 
     }
+
+    public boolean transfer(MoMoWallet to, double amount, String pin) {
+
+        if (to == null || to == this) {
+            return false;
+        }
+
+        if (!withdraw(amount, pin)) {
+            return false;
+        }
+
+        if (!to.deposit(amount)) {
+            balance += amount;
+            withdrawnToday -= amount;
+            transactionCount--;
+
+            return false;
+        }
+
+        return true;
+    }
+
+    public boolean changePin(String oldPin, String newPin) {
+
+        if (!this.pin.equals(oldPin)) {
+            return false;
+        }
+
+        if (newPin == null || !newPin.matches("[0-9]{4}")) {
+            return false;
+        }
+
+        this.pin = newPin;
+
+        return true;
+    }
 }
