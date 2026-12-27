@@ -154,3 +154,6 @@ NotificationTest.java:10: error: Notification is abstract; cannot be instantiate
 This happens because abstract classes cannot be instantiated directly. They must be extended by another class that provides implementations for their abstract methods.
 
 Overall, abstraction helps hide implementation details and exposes only the necessary methods. It makes the notification system easier to maintain, extend and manage because different notification channels follow a common structure while implementing their own specific behaviours.
+ 
+## AI use
+I used AI (Claude) to determine the structure of how the code will be in some parts. No code wriiten was used, it gave me different variable to figure out and insert and chnage what is necessary to be appropraite to the question's demanded answer
