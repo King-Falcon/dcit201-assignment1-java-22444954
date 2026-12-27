@@ -57,4 +57,46 @@ Taxi.java:38: error: getRegistrationNumber() in Taxi cannot override getRegistra
 The final keyword prevents subclasses from changing the implementation of a method. In this question, it ensures that all vehicle types use the same registration-number getter inherited from the Vehicle class. This helps maintain consistency and protects the intended behaviour of the parent class hence the meaning for the error
 
 ## AI Use
-I used AI to generate the diagram for inheritance, crosschecked it with my initital diagram and made the editing where neccessary. I alsoe cross checked my code is either on point or needs some correction before i look through to push it to my repository
+I used AI to generate the diagram for inheritance, crosschecked it with my initital diagram and made the editing where neccessary. I also cross checked my code is either on point or needs some correction before i look through to push it to my repository
+
+## Question 3: Polymorphism
+
+
+### Output
+```
+
+```
+
+### README Question 3 Answer
+
+### 1. Compile-time Polymorphism
+
+Compile-time polymorphism is demonstrated through method overloading in the `Payroll` class.
+
+The `calculateBonus()` method has two versions:
+
+- `calculateBonus(Employee e)` calculates a bonus of 10% of the employee's pay.
+- `calculateBonus(Employee e, double percent)` calculates a bonus using a percentage provided by the user.
+
+Java determines which method to execute based on the number and types of arguments supplied. This is known as compile-time polymorphism.
+
+### 2. Run-time Polymorphism
+
+Run-time polymorphism is demonstrated through method overriding in the employee subclasses.
+
+The `HourlyEmployee` and `CommissionEmployee` classes override `calculatePay()` and `getRole()`, while the `Intern` class overrides `getRole()`.
+
+When the program calls these methods, Java executes the appropriate implementation based on the actual object being referenced.
+
+### 3. Why Each Employee Prints the Correct Role
+
+Although all employees are stored in an `Employee[]` array, each object retains its actual class type.
+
+The `toString()` method in the parent class calls `getRole()` and `calculatePay()` instead of directly accessing the fields.
+
+Java uses dynamic method dispatch to execute the overridden methods belonging to each employee's actual class. Therefore, each employee displays the correct role and pay.
+
+This demonstrates inheritance, method overriding and run-time polymorphism.
+
+## AI use
+I used AI to understand the basic fundamaentals of polymorphsim better. I used it to also fix any error I got when compiling and added some improvement where neccessary. I also tested out different ways of writing simillar methods at some points
