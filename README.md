@@ -117,3 +117,40 @@ This demonstrates inheritance, method overriding and run-time polymorphism.
 
 ## AI use
 I used AI to understand the basic fundamaentals of polymorphsim better. I used it to also fix any error I got when compiling and added some improvement where neccessary. I also tested out different ways of writing simillar methods at some points
+
+
+### Question 4 - Abstraction
+
+
+
+## README Question 4 Answer
+
+# Abstraction in the Student Notification Service
+
+## 1. Why Notification is an Abstract Class
+
+The `Notification` class is abstract because it provides common properties and methods shared by all notification types, such as recipient, message, getters and the send method.
+
+It also contains abstract methods that must be implemented by its subclasses. An abstract class cannot be instantiated directly. This ensures that notifications are created through specific channels such as SMS, Email or Push.
+
+## 2. Why Schedulable is an Interface
+
+`Schedulable` is an interface because it defines a capability that certain notification types can perform.
+
+SMS and Email notifications implement this interface because they can be scheduled, while Push notifications do not implement it. This allows the system to schedule only notifications that support scheduling.
+
+## 3. Attempting to Instantiate Notification
+
+When I tried to create an object directly using `new Notification()`, the compiler produced an error:
+
+## Output
+```
+NotificationTest.java:10: error: Notification is abstract; cannot be instantiated
+        Notification n = new Notification("0241234567", "Hello");
+                         ^
+1 error
+```
+
+This happens because abstract classes cannot be instantiated directly. They must be extended by another class that provides implementations for their abstract methods.
+
+Overall, abstraction helps hide implementation details and exposes only the necessary methods. It makes the notification system easier to maintain, extend and manage because different notification channels follow a common structure while implementing their own specific behaviours.
